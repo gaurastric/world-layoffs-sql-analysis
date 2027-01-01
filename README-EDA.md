@@ -16,6 +16,7 @@ An analysis of reported company layoffs, from around the start of COVID-19 to ea
 - **Consumer** and **Retail** were among the hardest-hit industries.
 - The **United States** had the most layoffs of any country.
 - **2022** had the highest yearly total. 2023 was already high with only about three months of data.
+- **2021** had far fewer reported layoffs than the other years. This is consistent with the post-COVID hiring and funding boom.
 
 ## SQL techniques used
 - Aggregations: `SUM`, `MAX`, `MIN`, `GROUP BY`
