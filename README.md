@@ -28,4 +28,4 @@ Rows with total and percentage_layoff figures - Removed
 2. Run `sql/01_data_cleaning.sql`.
 
 # Key findings
-_To be added after EDA._
+_EDA and corresponding readme uploaded_
